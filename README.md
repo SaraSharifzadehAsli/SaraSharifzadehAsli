@@ -1,6 +1,6 @@
 # Sara Sharifzadeh
 
-Software engineer moving into machine learning. Three and a half years as a front-end engineer at Snappfood; BSc in Industrial Engineering, Sharif University of Technology (2022). Applying for a research master's, Fall 2027.
+Software engineer working on machine learning and software testing. Three and a half years as a front-end engineer at Snappfood; BSc in Industrial Engineering, Sharif University of Technology (2022). Applying for a research master's, Fall 2027.
 
 Each project below asks one question, compares against simple baselines, and reports its limits.
 
