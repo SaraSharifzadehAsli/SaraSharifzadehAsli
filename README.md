@@ -13,6 +13,7 @@ Each project below asks one question, compares against simple baselines, and rep
 | [simulation-surrogate-check](https://github.com/SaraSharifzadehAsli/simulation-surrogate-check) | Can a cheap emulator pick the plans worth a full run in a workshop simulation? | Trained on 200 plans, a quadratic emulator's top 10 always held a near-best plan, with 1,500 runs instead of 100,000. |
 | [road-crack-check](https://github.com/SaraSharifzadehAsli/road-crack-check) | How many labelled pavement patches does a crack classifier need, and do wall images transfer? | ResNet-18 (PyTorch): with 97 labelled patches and augmentation, balanced accuracy 0.97, against 0.99 with 9,680. A wall-trained model scored 0.98 on pavement, below a pavement model in every seed. |
 | [midi-gpt-control-check](https://github.com/SaraSharifzadehAsli/midi-gpt-control-check) | Does MIDI-GPT give the polyphony you ask for? | Requests for 1 to 4 voices were met in 88% of pieces, for 5 or 6 voices in 30%. |
+| [cis-trans-check](https://github.com/SaraSharifzadehAsli/cis-trans-check) | The same 200 bp DNA element in three cell types: how much of the change is the cell, and how much can a sequence model read? | On 53,988 ENCODE lentiMPRA elements, the same sequence agrees across cell types at r = 0.47 to 0.61, while replicates agree at 0.95 to 0.98. A k-mer ridge read the HepG2 minus K562 difference at r = 0.49, and 0.295 inside one source library. |
 
 ## Software testing and language models
 
